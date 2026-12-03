@@ -56,6 +56,6 @@ SIA-UC13 (Hapus Data Mahasiswa)  : Menghapus data mahasiswa dari sistem dengan s
 
 <!-- Collaboration dan Realization -->
 | ID       | Nama Collaboration                               | Use case yang direalisasikan           |
-| -------- | -------------------------------------------------|----------------------------------------|
+| -------- | ----- --------------------------------------------|----------------------------------------|
 | SIA-CO01 | Input Nilai Mata Kuliah                          | SIA-UC08 : Input Nilai Mata Kulia      |
 | SIA-CO02 | Melihat KRS                                      | SIA-UC09 : Lihat KRS                   |

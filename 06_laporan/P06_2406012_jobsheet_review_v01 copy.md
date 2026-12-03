@@ -19,7 +19,7 @@ Satu *activity diagram* mempunyai tepat satu *initial node* dan minimal satu *ac
 Unsur activity diagram menurut OMG UML 2.5.1 diringkas pada tabel berikut.
 Kesembilan unsur ini adalah seluruh kosakata gambar yang dipakai pada
 pertemuan ini.
-**<img src="image.png" alt="alt text" width="315">**
+**<img src="image.png" alt="Activity Diagram" width="315">**
 
 ## C. Hasil Praktikum
 
